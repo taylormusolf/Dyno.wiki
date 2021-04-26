@@ -16,6 +16,12 @@ The goal is to reach the exit
  6. Have an About screen that describes backstory and game instructions
  7. Have a production README
 
+## Wireframe
+ The app will have a modal as a start screen which will include a game description, story background as well as game controls
+ and level objectives.  There will be a mute sound option, social nav links bar and a start button which will kick off the game.
+ On the game screen there will be a reminder for the game controls as well as the player's current inventory of mementos collected.
+
+
 ## Timeline
  * Day 1: Get base environment rendered and begin player movement
  * Day 2: Finish basic movement and work on rope physics
