@@ -21,15 +21,16 @@ The goal is to reach the exit
  and level objectives.  There will be a mute sound option, social nav links bar and a start button which will kick off the game.
  On the game screen there will be a reminder for the game controls as well as the player's current inventory of mementos collected.
 
+## Technologies
+ * game logic will be in JavaScript
+ * game objects and images rendered in HTML 5 canvas
+ * game audio will utilize HTML audio
+ * game to be bundled with webpack and browserfy?
+ Major files will include the entry file, game.js, player.js
 
 ## Timeline
- * Day 1: Get base environment rendered and begin player movement
+ * Day 1: Setup all necessary dependencies.  Write skeleton of entry file and all needed files.  
+  Start getting base environment rendered and begin player movement.
  * Day 2: Finish basic movement and work on rope physics
  * Day 3: Finish rope physics and add 'memento' items
  * Day 4: Add level variation and finish styling
-
-## Technologies
-JavaScript, HTML 5 Canvas, webpack, audio
-
-
-
