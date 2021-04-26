@@ -4,7 +4,7 @@
 Rock climbing themed platforming game where you can climb the mountain face and use rope to dynamically 
 jump from rock face to rock face all the while collecting mementos from climbers that had been there before.  
 
-It is a 1-player game where the user controls 'Dynoman' a rock climber.  There is an entrance to each level and an exit.
+It is a 1-player game where the user controls 'Dynoman', a rock climber.  There is an entrance to each level and an exit.
 The goal is to reach the exit
 
 ## Functionality and MVP's
