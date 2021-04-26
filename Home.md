@@ -14,10 +14,10 @@ JavaScript, HTML 5 Canvas, webpack, audio
  5. Player can go into new environments or levels
 
 ## Timeline
- Day 1: Get base environment rendered and begin player movement
- Day 2: Finish basic movement and work on rope physics
- Day 3: Finish rope physics and add 'memento' items
- Day 4: Add level variation and finish styling
+ * Day 1: Get base environment rendered and begin player movement
+ * Day 2: Finish basic movement and work on rope physics
+ * Day 3: Finish rope physics and add 'memento' items
+ * Day 4: Add level variation and finish styling
 
 
 
