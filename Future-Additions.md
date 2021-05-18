@@ -6,9 +6,9 @@ Immediate
 5. Platform drop through issue
 
 Future
-6. Rope feature
-7. Additional levels
-8. Sprite animations
-9. Stamina bar for climbing
-10. Mementos
-11. Inventory
+* Rope feature
+* Additional levels
+* Sprite animations
+* Stamina bar for climbing
+* Mementos
+* Inventory
