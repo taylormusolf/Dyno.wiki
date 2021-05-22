@@ -6,6 +6,7 @@ Future
 * Rope feature
 * Additional levels
 * Sprite animations
+* Lives
 * Stamina bar for climbing
 * Mementos
 * Inventory
